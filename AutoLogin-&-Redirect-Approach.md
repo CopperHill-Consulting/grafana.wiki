@@ -1,11 +1,11 @@
-# URL structure
+**URL structure**
 https://[dev]air.copperhillair.com/login 
 GET Request
 
-## Query Params
+**Query Params**
 t={base64 encoded login credentials JSON} 
 
-**Example: (Login credentials JSON format) **
+**Example: (Login credentials JSON format)**
 `{ "user": "cphair", "pass": "cph1500" } `
 encoded as
 `ewogICJ1c2VyIjogImNwaGFpciIsCiAgInBhc3MiOiAiY3BoMTUwMCIKfQ== `
