@@ -1,5 +1,5 @@
 # URL structure
-https://[dev]air.copperhillair.com/login 
+https://[dev]air.copperhillair.com/login
 GET Request
 
 ## Query Params
