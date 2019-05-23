@@ -6,13 +6,7 @@ https://[dev]air.copperhillair.com/login
 t={base64 encoded login credentials JSON} 
 
 **Example: (Login credentials JSON format)**
-<br />`{ "user": "cphair", "pass": "cph1500" } `
+<br />`{ "user": "cphair", "pass": "cph1500", "redirect_to": "[full URL here]" } `
 <br />encoded as
-<br />`ewogICJ1c2VyIjogImNwaGFpciIsCiAgInBhc3MiOiAiY3BoMTUwMCIKfQ== `
-<br /><br /><br />
-redirect={URI encoded dashboard location (URL directory path + query string) } 
+<br />`eyAidXNlciI6ICJjcGhhaXIiLCAicGFzcyI6ICJjcGgxNTAwIiwgInJlZGlyZWN0X3RvIjogImh0dHA6Ly9sb2NhbGhvc3Q6MzAwMC9kL0pKbjVseWtaay9uZXctZGFzaGJvYXJkLWNvcHk/b3JnSWQ9MSIgfQ==`
 
-**Example:**
-<br />`/d/EONmdy6ik/secondary?orgId=1&kiosk=tv`
-<br />encoded as
-<br />`%2Fd%2FEONmdy6ik%2Fsecondary%3ForgId%3D1%26kiosk%3Dtv`
