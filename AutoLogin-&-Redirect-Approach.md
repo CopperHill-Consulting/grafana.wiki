@@ -1,5 +1,5 @@
 # URL structure
-https://[dev]air.copperhillair.com/login
+https://[dev]air.copperhillair.com/
 <br />GET Request
 ## Query Params
 t={base64 encoded login credentials JSON} 
