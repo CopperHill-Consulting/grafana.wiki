@@ -5,16 +5,10 @@ https://[dev]air.copperhillair.com/
 t={base64 encoded login credentials JSON} 
 
 **Example: (Login credentials JSON format)**
-<br />`{ "user": "cphair", "pass": "cph1500", "logout": true }`
+<br />`{ "user": "cphair", "pass": "cph1500", "logout": true, "redirect": "%2Fd%2FEONmdy6ik%2Fsecondary%3ForgId%3D1%26kiosk%3Dtv" }`
 <br />encoded as
-<br />`eyAidXNlciI6ICJjcGhhaXIiLCAicGFzcyI6ICJjcGgxNTAwIiwgImxvZ291dCI6IHRydWUgfQ==`
-<br /><br /><br />
-redirect={URI encoded dashboard location (URL directory path + query string) } 
-
-**Example:**
-<br />`/d/EONmdy6ik/secondary?orgId=1&kiosk=tv`
-<br />encoded as
-<br />`%2Fd%2FEONmdy6ik%2Fsecondary%3ForgId%3D1%26kiosk%3Dtv`
+<br />`eyAidXNlciI6ICJjcGhhaXIiLCAicGFzcyI6ICJjcGgxNTAwIiwgImxvZ291dCI6IHRydWUsICJyZWRpcmVjdCI6ICIlMkZkJTJGRU9ObWR5NmlrJTJGc2Vjb25kYXJ5JTNGb3JnSWQlM0QxJTI2a2lvc2slM0R0diIgfQ==`
+<br />
 
 ## Bookmarklet
 If you want to have a browser bookmark that will assist in creating the AutoLogin URL you can do the following:
