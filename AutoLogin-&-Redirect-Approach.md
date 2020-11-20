@@ -2,13 +2,30 @@
 https://[dev]air.copperhillair.com/
 <br />GET Request
 ## Query Params
-t={base64 encoded login credentials JSON} 
+`t={base64 encoded login credentials JSON}`
 
 **Example: (Login credentials JSON format)**
-<br />`{ "user": "cphair", "pass": "cph1500", "logout": true, "redirect": "%2Fd%2FEONmdy6ik%2Fsecondary%3ForgId%3D1%26kiosk%3Dtv" }`
-<br />encoded as
-<br />`eyAidXNlciI6ICJjcGhhaXIiLCAicGFzcyI6ICJjcGgxNTAwIiwgImxvZ291dCI6IHRydWUsICJyZWRpcmVjdCI6ICIlMkZkJTJGRU9ObWR5NmlrJTJGc2Vjb25kYXJ5JTNGb3JnSWQlM0QxJTI2a2lvc2slM0R0diIgfQ==`
-<br />
+```json
+{
+  "user": "the-username",
+  "pass": "the-password",
+  "redirect": "/d/5uwRwmNMk/territory-map?orgId=2"
+}
+```
+
+base-64 encoded by doing something similar to the following in the JS console while in AIR:
+```javascript
+console.log(`${location.origin}/public/views/auto-login.html?t=` + btoa(JSON.stringify({
+  user: "the-username",
+  pass: "the-password",
+  redirect: "/d/5uwRwmNMk/territory-map?orgId=2"
+})));
+```
+
+This will result in a URL similar to this:
+```
+https://air.copperhillair.com/public/views/auto-login.html?t=eyAidXNlciI6ICJjcGhhaXIiLCAicGFzcyI6ICJjcGgxNTAwIiwgImxvZ291dCI6IHRydWUsICJyZWRpcmVjdCI6ICIlMkZkJTJGRU9ObWR5NmlrJTJGc2Vjb25kYXJ5JTNGb3JnSWQlM0QxJTI2a2lvc2slM0R0diIgfQ==
+```
 
 ## Bookmarklet
 If you want to have a browser bookmark that will assist in creating the AutoLogin URL you can do the following:
